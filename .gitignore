@@ -1,0 +1,11 @@
+assets/
+AGENTS.md
+.env
+src/SaulTTS/models/
+src/SaulTTS/audio_cache/
+src/SaulTTS/Settings.cs
+src/SaulTTS/bin/
+src/SaulTTS/obj/
+src/SaulTTS/.vs/
+src/SaulTTS/*.user
+src/SaulTTS/*.suo
